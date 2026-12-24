@@ -1,0 +1,8 @@
+[package]
+name = "typed-memory"
+version = "0.2.0"
+edition = "2021"
+description = "Formalized agent memory in Rust: memory is code, bad memory does not compile, checks cost 0 tokens."
+license = "MIT"
+
+[dependencies]
